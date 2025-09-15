@@ -1,0 +1,222 @@
+{
+  "sources": {
+    "@context": {
+      "@vocab": "https://schema.org/",
+      "mysticalDepths": "https://mysteryshul.com/schema/mysticalDepths/",
+      "wiseowl": "https://wiseowl.wiki/schema/"
+    },
+    "@type": "DataCatalog",
+    "name": "Ki Teitzei Mystical Sources - 5738",
+    "description": "Curated sources for Parshat Ki Teitzei mystical analysis for 9 Elul 5738 (September 10, 1978)",
+    "identifier": "ki-teitzei-sources-5738",
+    "dateCreated": "1978-09-10",
+    "temporalCoverage": "9 Elul 5738 / September 10, 1978",
+    "publisher": {
+      "@type": "Organization",
+      "name": "MysteryShul.com",
+      "url": "https://mysteryshul.com"
+    },
+    "dataset": [
+      {
+        "@type": "Dataset",
+        "title": "Zohar on Spiritual Warfare - Going Out to Battle",
+        "author": "Zohar Literature",
+        "url": "https://www.chabad.org/kabbalah/article_cdo/aid/1585684/jewish/Daily-Zohar-Ki-Teitzei-Day-1.htm",
+        "sourceType": "Zoharic",
+        "motif": "Inner Battle/Spiritual Warfare",
+        "archetype": "Divine Warrior",
+        "tags": [
+          "ki-teitzei",
+          "spiritual-warfare",
+          "zohar",
+          "inner-battle"
+        ]
+      },
+      {
+        "@type": "Dataset",
+        "title": "Baal Shem Tov - Learning from the Enemy's Methods",
+        "author": "Rabbi Israel Baal Shem Tov",
+        "url": "https://www.chabad.org/kabbalah/article_cdo/aid/2286412/jewish/Learning-from-the-Enemy.htm",
+        "sourceType": "Chassidic",
+        "motif": "Transforming Opposition/Learning from Adversity",
+        "archetype": "Divine Alchemist",
+        "tags": [
+          "baal-shem-tov",
+          "spiritual-alchemy",
+          "transformation",
+          "ki-teitzei"
+        ]
+      },
+      {
+        "@type": "Dataset",
+        "title": "Sefer Yetzirah - Letter Vav and Divine Connection",
+        "author": "Traditional Attribution",
+        "url": "https://www.britannica.com/topic/Sefer-Yetzira",
+        "sourceType": "Sefer Yetzirah",
+        "motif": "Letters of Creation/Divine Hooks",
+        "archetype": "Cosmic Connector",
+        "tags": [
+          "sefer-yetzirah",
+          "letter-vav",
+          "divine-connection",
+          "creation"
+        ]
+      },
+      {
+        "@type": "Dataset",
+        "title": "Rashi on Just Warfare and Moral Combat",
+        "author": "Rashi (Rabbi Shlomo Yitzchaki)",
+        "url": "https://www.chabad.org/library/article_cdo/aid/2827062/jewish/Dvar-Torah-Questions-and-Answers-on-Ki-Teitzei.htm",
+        "sourceType": "Midrash/Aggregation",
+        "motif": "Just War/Moral Boundaries",
+        "archetype": "Righteous Judge",
+        "tags": [
+          "rashi",
+          "just-war",
+          "ethics",
+          "ki-teitzei"
+        ]
+      },
+      {
+        "@type": "Dataset",
+        "title": "Ohr HaChaim on Divine Assistance in Battle",
+        "author": "Rabbi Chaim ben Attar (Ohr HaChaim)",
+        "sourceType": "Midrash/Aggregation",
+        "motif": "Divine Partnership in Struggle",
+        "archetype": "Sacred Alliance",
+        "tags": [
+          "ohr-hachaim",
+          "divine-assistance",
+          "partnership",
+          "struggle"
+        ]
+      },
+      {
+        "@type": "Dataset",
+        "title": "Alter Rebbe on Bar Mitzvah as Spiritual Warfare",
+        "author": "Rabbi Schneur Zalman of Liadi",
+        "url": "https://www.chabad.org/library/article_cdo/aid/4562340/jewish/Speeches-to-Say-at-a-Bar-Mitzvah-Ki-Teitzei.htm",
+        "sourceType": "Chassidic",
+        "motif": "Coming of Age Battle/Yetzer Hara Combat",
+        "archetype": "Spiritual Warrior Initiation",
+        "tags": [
+          "alter-rebbe",
+          "bar-mitzvah",
+          "spiritual-warfare",
+          "coming-of-age"
+        ]
+      },
+      {
+        "@type": "Dataset",
+        "title": "Psalm 23 - The Shepherd's Protection in Battle",
+        "author": "King David",
+        "url": "https://www.chabad.org/library/article_cdo/aid/3832324/jewish/Psalm-23-L-rd-Is-My-Shepherd.htm",
+        "sourceType": "Contemporary/Applied Mystical",
+        "motif": "Divine Protection/Shepherd Warrior",
+        "archetype": "Protected Combatant",
+        "tags": [
+          "psalm-23",
+          "divine-protection",
+          "shepherd-warrior",
+          "david"
+        ]
+      }
+    ]
+  },
+  "outline": {
+    "@context": {
+      "@vocab": "https://schema.org/",
+      "mysticalDepths": "https://mysteryshul.com/schema/mysticalDepths/",
+      "wiseowl": "https://wiseowl.wiki/schema/"
+    },
+    "@type": "Article",
+    "name": "Ki Teitzei: The Archetype of Sacred Warfare",
+    "description": "Mystical analysis of Parshat Ki Teitzei exploring themes of spiritual battle, divine assistance, and inner transformation",
+    "identifier": "ki-teitzei-mystical-depths-5738",
+    "dateCreated": "1978-09-10",
+    "temporalCoverage": "9 Elul 5738 / September 10, 1978",
+    "keywords": [
+      "ki-teitzei",
+      "mystical-depths",
+      "spiritual-warfare",
+      "transformation",
+      "divine-assistance",
+      "jewish-mysticism"
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "MysteryShul.com",
+      "url": "https://mysteryshul.com"
+    },
+    "about": [
+      {
+        "@type": "Thing",
+        "name": "Living Principle",
+        "description": "כִּי תֵצֵא - When you go forth to war against your inner adversary with divine assistance",
+        "sameAs": "https://wiseowl.wiki/archetype/sacred-warfare"
+      },
+      {
+        "@type": "Thing",
+        "name": "Zoharic Mysticism",
+        "description": "The divine warrior who transforms opposition into spiritual fuel",
+        "theme": "Spiritual Alchemy/Battle Transformation",
+        "sameAs": "https://wiseowl.wiki/concept/spiritual-alchemy"
+      },
+      {
+        "@type": "Thing",
+        "name": "Chassidic Development",
+        "description": "Learning from the enemy's methods to serve the Divine",
+        "theme": "Transformative Combat/Divine Strategy",
+        "sameAs": "https://wiseowl.wiki/concept/transformative-combat"
+      },
+      {
+        "@type": "Thing",
+        "name": "Sefer Yetzirah",
+        "description": "The Hebrew letter ו (Vav) - the divine hook connecting all opposites",
+        "theme": "Letter Mysticism/Cosmic Connection",
+        "sameAs": "https://wiseowl.wiki/concept/vav-archetype"
+      },
+      {
+        "@type": "Thing",
+        "name": "Integration Practice",
+        "description": "Daily spiritual warfare through conscious transformation of challenges",
+        "theme": "Embodied Combat/Contemplative Resistance",
+        "sameAs": "https://wiseowl.wiki/practice/spiritual-warfare"
+      }
+    ]
+  },
+  "birth_chart": {
+    "birth_date": "September 10, 1978",
+    "birth_time": "9:00 PM CDT",
+    "birth_location": "St. Louis, Missouri",
+    "hebrew_date": "9 Elul 5738",
+    "torah_portion": "Ki Teitzei",
+    "sun_sign": "Virgo",
+    "moon_sign": "Sagittarius",
+    "rising_sign": "Gemini",
+    "planetary_positions": {
+      "sun": "17° Virgo",
+      "moon": "19° Sagittarius",
+      "mercury": "1° Virgo",
+      "venus": "3° Scorpio",
+      "mars": "24° Libra",
+      "jupiter": "1° Leo",
+      "saturn": "6° Virgo",
+      "uranus": "13° Scorpio",
+      "neptune": "16° Sagittarius",
+      "pluto": "15° Libra"
+    }
+  },
+  "historical_context": {
+    "date": "September 10, 1978",
+    "hebrew_date": "9 Elul 5738",
+    "world_events": {
+      "major_event": "Camp David Accords negotiations ongoing (concluded September 17, 1978)",
+      "pope": "Pope John Paul I (died September 28, 1978 after only 33 days)",
+      "politics": "Iranian revolution building, Rhodesian conflict continuing",
+      "culture": "Disco era, 'Grease' and 'Saturday Night Fever' popular"
+    },
+    "jewish_calendar": "Week 2 of Elul, month of teshuvah and preparation for Rosh Hashanah",
+    "psalms_cycle": "Psalms 44-48 and 22-24, with Psalm 23 as central text"
+  }
+}
